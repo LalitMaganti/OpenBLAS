@@ -121,7 +121,7 @@ jobs:
                     -DCMAKE_C_COMPILER_LAUNCHER=ccache \
                     -DCMAKE_Fortran_COMPILER_LAUNCHER=ccache \
                     ..
-              cmake --build .
+              cmake --build . --parallel $(nproc)
               ;;
             *)
               echo "::error::Configuration not supported"
